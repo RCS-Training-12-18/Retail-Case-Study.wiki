@@ -18,7 +18,7 @@ In this project, we will be migrating the existing Retail project to use the New
 1. Find total Promotion sales generated on weekdays and weekends for each region, year & month 
 2. Find the most popular promotion which generated highest sales in each region 
 
-## Steps Involved
+### Steps Involved
 1. Create pySpark scripts for initial and incremental loads. The script will read sales and promotion tables based on last_update_date column from mysql and store them in AVRO format in S3 buckets. You might want to add a last_update_date in the tables
 
 2. A second pySpark script will read the AVRO files, filter out all non-promotion records from input, join the promotion and sales tables and save the data in Parquet format in S3 buckets.
