@@ -35,8 +35,3 @@ In this project, we will be migrating the existing Retail project to use the New
     Region ID, Promotion ID, Promotion Cost, total sales 
 
 6. Automate the workflow using Airflow scheduler
-
-
-## Additional Assignment
-1. Modify the spark code in step 1. to write the result to Kafka topics called “RetailSales” and “PromoData”
-2. Write a Spark Kafka Consumer which will subscribe to above topics and write the output in AVRO format in S3 buckets.
